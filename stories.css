@@ -1,0 +1,57 @@
+.stories {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  align-content: space-between;
+  
+  padding-bottom: 8.5rem;
+}
+.inner-stories {
+  width: 75rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+}
+
+.story {
+  min-height: 20rem;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  padding-top: 5rem;
+}
+
+.story > img { 
+  height: 10rem;
+  width: 10rem;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 100%;
+}
+.story-text {
+  background-color: #e5d7cd;
+  border-radius: 1.5rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 5rem 3rem 2rem 3rem;
+  gap: 2rem;
+}
+
+.story-text > p {
+  padding: 1rem;
+  font-size: 1.2rem;
+}
+
+.story-text > a {
+  padding: 1rem 0;
+  font-size: 1.5rem;
+}

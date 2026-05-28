@@ -1,0 +1,133 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.inner-about {
+  background-color: #e5d7cd;
+  width: 75rem;
+  border-radius: 1.5rem;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 7rem 0;
+}
+
+.description,
+.pointed-review {
+  height: 30rem;
+  width: 40%;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.description > h1 {
+  padding: 1rem;
+  text-align: center;
+}
+
+.description > p {
+  font-size: 1.5rem;
+  width: 70%;
+  text-align: center;
+}
+
+.description > a {
+  background-color: #670101;
+  color: #fff;
+  border-radius: 1.5rem;
+  font-size: 1.2rem;
+  padding: 2rem 4rem;
+}
+
+.pointed-review {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.pointed-review-text {
+  background-color: #670101;
+  color: #fff;
+  border-radius: 1.5rem;
+  position: relative;
+  width: 100%;
+  height: calc(100% - 10rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 1rem;
+  padding-top: 5rem;
+}
+
+.pointed-review > img {
+  border-radius: 100%;
+  position: absolute;
+  top: 0;
+  left: calc(50% - 5rem);
+  width: 10rem;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.pointed-review-text > p {
+  width: 70%;
+  text-align: center;
+}
+
+.pointed-review-text > a {
+  font-size: 1.5rem;
+}
+
+.reviews {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 8.5rem;
+}
+
+.reviews-inner {
+  width: 55rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.review {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e5d7cd;
+  border-radius: 1.5rem;
+  padding: 2rem 4rem;
+  gap: 1rem;
+}
+.photo-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.photo-block > img {
+  border-radius: 100%;
+  width: 10rem;
+  object-fit: contain;
+}
+
+.review > p {
+  font-size: 1.3rem;
+}

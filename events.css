@@ -1,0 +1,42 @@
+.events {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-bottom: 8.5rem;
+}
+
+.inner-events {
+  height: 100%;
+  width: 75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 8.5rem;
+}
+.event {
+  position: relative;
+  width: 100%;
+  height: 40rem;
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.event > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event > p {
+  background-color: #00000067;
+  z-index: 1;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  color: #fff;
+  padding: 0.5rem;
+  font-size: 2rem;
+}
